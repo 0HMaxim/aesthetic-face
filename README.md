@@ -9,3 +9,4 @@ Stack:
 - Lucide React
 - i18next
 - Firebace
+- Icon - iconify [https://icon-sets.iconify.design]
